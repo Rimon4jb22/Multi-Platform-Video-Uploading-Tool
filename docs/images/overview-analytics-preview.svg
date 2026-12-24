@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="100%" height="auto" role="img" aria-label="MPVUT Overview, Executive Analytics and 5-Tier RBAC">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="390" rx="20" fill="url(#bg4)" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="48" y="48" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="800">Executive Overview, Live Analytics &amp; Team Security</text>
+  <text x="48" y="74" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">Monitor every channel, track views/reach/followers, recover failed jobs, and export clean PDF/CSV reports.</text>
+
+  <!-- Card 1: Overview -->
+  <rect x="48" y="102" width="352" height="248" rx="16" fill="#0F172A" stroke="#3B82F6" stroke-width="1.4"/>
+  <text x="72" y="136" fill="#60A5FA" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="800">OVERVIEW WORKSPACE</text>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" fill="#CBD5E1">
+    <text x="72" y="170">• Today / Weekly / Monthly pulse</text>
+    <text x="72" y="198">• Daily team &amp; publishing history</text>
+    <text x="72" y="226">• Top performer &amp; channel health</text>
+    <text x="72" y="254">• One-click failed job recovery</text>
+    <text x="72" y="282">• Role-tailored desk (1D to 6M)</text>
+  </g>
+  <rect x="72" y="302" width="304" height="30" rx="8" fill="#1E293B"/>
+  <text x="224" y="322" text-anchor="middle" fill="#93C5FD" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600">Instant CSV Export Built-In</text>
+
+  <!-- Card 2: Analytics -->
+  <rect x="424" y="102" width="352" height="248" rx="16" fill="#0F172A" stroke="#10B981" stroke-width="1.4"/>
+  <text x="448" y="136" fill="#34D399" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="800">EXECUTIVE ANALYTICS</text>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" fill="#CBD5E1">
+    <text x="448" y="170">• Views, Reach, Followers &amp; Engagement</text>
+    <text x="448" y="198">• Area &amp; Bar trend charts by date</text>
+    <text x="448" y="226">• Cross-platform comparison matrix</text>
+    <text x="448" y="254">• Best vs. Worst performing content</text>
+    <text x="448" y="282">• Filter by platform, handle, category</text>
+  </g>
+  <rect x="448" y="302" width="304" height="30" rx="8" fill="#1E293B"/>
+  <text x="600" y="322" text-anchor="middle" fill="#6EE7B7" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600">Printable Executive PDF Reports</text>
+
+  <!-- Card 3: Security & Control -->
+  <rect x="800" y="102" width="352" height="248" rx="16" fill="#0F172A" stroke="#A855F7" stroke-width="1.4"/>
+  <text x="824" y="136" fill="#C084FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="800">TEAM RBAC &amp; ZERO-TRUST</text>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" fill="#CBD5E1">
+    <text x="824" y="170">• 5 Roles: Super Admin → Analyst</text>
+    <text x="824" y="198">• Asset-level channel permissions</text>
+    <text x="824" y="226">• Optional 2nd Password (Level 5)</text>
+    <text x="824" y="254">• Fernet-encrypted OAuth tokens</text>
+    <text x="824" y="282">• Network-synced UTC clock guard</text>
+  </g>
+  <rect x="824" y="302" width="304" height="30" rx="8" fill="#1E293B"/>
+  <text x="976" y="322" text-anchor="middle" fill="#D8B4FE" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600">100% Portable Support/ Backup</text>
+</svg>

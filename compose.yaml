@@ -1,0 +1,107 @@
+name: mpvut-distribution
+
+x-instance-labels: &instance-labels
+  smpmt.product: SMPMT
+  smpmt.mode: docker
+
+x-app-environment: &app-environment
+  SMPMT_ENV: production
+  SMPMT_PROJECT_ROOT: /opt/smpmt
+  SMPMT_SUPPORT_ROOT: /opt/smpmt/Support
+  SMPMT_FRONTEND_DIST: /opt/smpmt/Core/frontend-dist
+  SMPMT_SECRET_KEY_FILE: /opt/smpmt/Support/Data/keys/secret_key
+  USE_POSTGRES: "1"
+  USE_SQLITE: "0"
+  POSTGRES_DB: ${POSTGRES_DB:-mpvut}
+  POSTGRES_USER: ${POSTGRES_USER:-mpvut}
+  POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mpvut-local-db}
+  POSTGRES_HOST: postgres
+  POSTGRES_PORT: "5432"
+  CELERY_BROKER_URL: redis://redis:6379/0
+  CELERY_RESULT_BACKEND: redis://redis:6379/1
+  RATE_LIMIT_CACHE_URL: redis://redis:6379/2
+  FILE_UPLOAD_TEMP_DIR: /opt/smpmt/Support/Runtime/tmp
+  SMPMT_VERSION: a001
+  ENABLE_DJANGO_ADMIN: "0"
+  SMPMT_ALLOW_LAN: "1"
+  SECURE_SSL_REDIRECT: "0"
+  SESSION_COOKIE_SECURE: "0"
+  CSRF_COOKIE_SECURE: "0"
+  ALLOW_REMOTE_BOOTSTRAP: "1"
+
+x-app-volumes: &app-volumes
+  - ./Support/Data/media:/opt/smpmt/Support/Data/media
+  - ./Support/Data/keys:/opt/smpmt/Support/Data/keys
+  - ./Support/Runtime:/opt/smpmt/Support/Runtime
+  - ./Support/Temp:/opt/smpmt/Support/Temp
+  - ./Support/Logs:/opt/smpmt/Support/Logs
+  - ./Support/Backup:/opt/smpmt/Support/Backup
+
+services:
+  postgres:
+    image: postgres:17.12-alpine3.25
+    env_file:
+      - path: ./Support/Config/app.env
+        required: false
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-mpvut}
+      POSTGRES_USER: ${POSTGRES_USER:-mpvut}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mpvut-local-db}
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      - ./Support/Data/PostgreSQL:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    labels: *instance-labels
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.2.17-alpine3.22
+    command: ["redis-server", "--appendonly", "yes", "--save", "60", "1000"]
+    volumes:
+      - ./Support/Data/Redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 8
+    labels: *instance-labels
+    restart: unless-stopped
+
+  app:
+    image: mpvut-distribution:a001
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SMPMT_VERSION: a001
+    env_file:
+      - path: ./Support/Config/app.env
+        required: false
+    environment: *app-environment
+    init: true
+    user: "0:0"
+    cap_add:
+      - SYS_TIME
+    entrypoint: ["/usr/local/bin/smpmt-entrypoint"]
+    volumes: *app-volumes
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    ports:
+      - "1028:1028"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:1028/api/auth/status/', timeout=3)"]
+      interval: 20s
+      timeout: 5s
+      retries: 8
+      start_period: 25s
+    labels: *instance-labels
+    restart: unless-stopped
+    stop_grace_period: 2m

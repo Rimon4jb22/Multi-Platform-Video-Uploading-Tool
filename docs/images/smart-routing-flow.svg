@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="auto" role="img" aria-label="Smart Folder and Aspect Ratio Auto-Sorting">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="400" rx="20" fill="url(#bg2)" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="48" y="48" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="800">Smart Folder Upload &amp; Aspect-Ratio Auto-Sorting</text>
+  <text x="48" y="74" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">Drop or select a folder — MPVUT reads video dimensions and automatically routes each file to the right platform.</text>
+
+  <!-- Step 1: Folder -->
+  <rect x="48" y="106" width="270" height="248" rx="16" fill="#1E293B" stroke="#475569" stroke-width="1.5"/>
+  <rect x="68" y="126" width="90" height="26" rx="13" fill="#312E81"/>
+  <text x="113" y="143" text-anchor="middle" fill="#C7D2FE" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700">1. YOUR FOLDER</text>
+
+  <g font-family="Consolas, monospace" font-size="12">
+    <rect x="68" y="168" width="230" height="36" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="82" y="191" fill="#38BDF8">news_clip_16x9.mp4</text>
+
+    <rect x="68" y="214" width="230" height="36" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="82" y="237" fill="#F472B6">reel_vertical_9x16.mp4</text>
+
+    <rect x="68" y="260" width="230" height="36" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="82" y="283" fill="#34D399">square_promo_1x1.mp4</text>
+
+    <rect x="68" y="306" width="230" height="32" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-dasharray="4 3"/>
+    <text x="82" y="326" fill="#FBBF24">+ matching .jpg / .png thumbs</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <path d="M326 230 L382 230" stroke="#06B6D4" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="380,222 396,230 380,238" fill="#06B6D4"/>
+
+  <!-- Step 2: Ratio Engine -->
+  <rect x="404" y="106" width="280" height="248" rx="16" fill="#1E293B" stroke="#06B6D4" stroke-width="1.8"/>
+  <rect x="424" y="126" width="126" height="26" rx="13" fill="#083344"/>
+  <text x="487" y="143" text-anchor="middle" fill="#67E8F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700">2. AUTO-DETECTOR</text>
+
+  <!-- 16:9 -->
+  <rect x="424" y="168" width="240" height="50" rx="10" fill="#0F172A" stroke="#334155"/>
+  <rect x="438" y="182" width="32" height="18" rx="3" fill="none" stroke="#38BDF8" stroke-width="2"/>
+  <text x="482" y="190" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">16:9 Landscape</text>
+  <text x="482" y="207" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">Widescreen video detected</text>
+
+  <!-- 9:16 -->
+  <rect x="424" y="228" width="240" height="50" rx="10" fill="#0F172A" stroke="#334155"/>
+  <rect x="445" y="237" width="18" height="30" rx="3" fill="none" stroke="#F472B6" stroke-width="2"/>
+  <text x="482" y="250" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">9:16 Portrait</text>
+  <text x="482" y="267" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">Vertical / Reels / Shorts</text>
+
+  <!-- 1:1 -->
+  <rect x="424" y="288" width="240" height="50" rx="10" fill="#0F172A" stroke="#334155"/>
+  <rect x="442" y="300" width="24" height="24" rx="3" fill="none" stroke="#34D399" stroke-width="2"/>
+  <text x="482" y="310" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">1:1 Square</text>
+  <text x="482" y="327" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">Feed-ready square format</text>
+
+  <!-- Arrows 2 -->
+  <g stroke="#6366F1" stroke-width="2.5" fill="none">
+    <path d="M684 193 L752 152"/>
+    <path d="M684 253 L752 248"/>
+    <path d="M684 313 L752 326"/>
+  </g>
+
+  <!-- Step 3: Destinations -->
+  <rect x="756" y="106" width="396" height="248" rx="16" fill="#1E293B" stroke="#475569" stroke-width="1.5"/>
+  <rect x="776" y="126" width="160" height="26" rx="13" fill="#064E3B"/>
+  <text x="856" y="143" text-anchor="middle" fill="#6EE7B7" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700">3. SMART DESTINATIONS</text>
+
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <rect x="776" y="164" width="356" height="54" rx="10" fill="#0F172A" stroke="#EF4444" stroke-width="1.2"/>
+    <text x="794" y="187" fill="#F8FAFC" font-size="14" font-weight="700">YouTube &amp; Facebook Video</text>
+    <text x="794" y="206" fill="#94A3B8" font-size="12">Receives 16:9 video + matched 16:9 thumbnail</text>
+
+    <rect x="776" y="228" width="356" height="54" rx="10" fill="#0F172A" stroke="#EC4899" stroke-width="1.2"/>
+    <text x="794" y="251" fill="#F8FAFC" font-size="14" font-weight="700">Instagram Reels • FB Reels • TikTok • Shorts</text>
+    <text x="794" y="270" fill="#94A3B8" font-size="12">Receives 9:16 vertical video + portrait cover</text>
+
+    <rect x="776" y="292" width="356" height="48" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+    <text x="794" y="314" fill="#F8FAFC" font-size="13" font-weight="700">Facebook • Instagram • TikTok (1:1 Square)</text>
+    <text x="794" y="331" fill="#94A3B8" font-size="11">All captions &amp; first comments: Global or Per-Channel</text>
+  </g>
+</svg>

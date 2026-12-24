@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" height="auto" role="img" aria-label="MPVUT Multi Platform Video Uploading Tool Hero Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="52%" stop-color="#141E3A"/>
+      <stop offset="100%" stop-color="#1B1240"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.96"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="420" rx="24" fill="url(#bgGrad)"/>
+  <circle cx="180" cy="70" r="150" fill="#6366F1" opacity="0.14" filter="url(#glow)"/>
+  <circle cx="1040" cy="340" r="180" fill="#06B6D4" opacity="0.12" filter="url(#glow)"/>
+  <rect x="0" y="0" width="1200" height="420" rx="24" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="0.6" opacity="0.25">
+    <line x1="0" y1="84" x2="1200" y2="84"/>
+    <line x1="0" y1="168" x2="1200" y2="168"/>
+    <line x1="0" y1="252" x2="1200" y2="252"/>
+    <line x1="0" y1="336" x2="1200" y2="336"/>
+    <line x1="300" y1="0" x2="300" y2="420"/>
+    <line x1="600" y1="0" x2="600" y2="420"/>
+    <line x1="900" y1="0" x2="900" y2="420"/>
+  </g>
+
+  <!-- Top Pill Badge -->
+  <rect x="56" y="42" width="330" height="32" rx="16" fill="#1E293B" stroke="#4F46E5" stroke-width="1.2"/>
+  <circle cx="76" cy="58" r="5" fill="#10B981"/>
+  <text x="92" y="63" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600">SELF-HOSTED STUDIO  •  DOCKER READY</text>
+
+  <!-- Title -->
+  <text x="56" y="138" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">MPVUT</text>
+  <rect x="56" y="154" width="180" height="5" rx="2.5" fill="url(#accentGrad)"/>
+
+  <text x="56" y="196" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="600">Multi Platform Video Uploading Tool</text>
+  <text x="56" y="232" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16">Publish once. Reach YouTube, Facebook, Instagram &amp; TikTok together.</text>
+  <text x="56" y="258" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16">100% private &amp; self-hosted on your own server or PC.</text>
+
+  <!-- Feature Chips -->
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="56" y="294" width="156" height="36" rx="10" fill="#1E293B" stroke="#334155"/>
+    <text x="134" y="317" text-anchor="middle" fill="#E2E8F0">Multi-Destination</text>
+
+    <rect x="224" y="294" width="154" height="36" rx="10" fill="#1E293B" stroke="#334155"/>
+    <text x="301" y="317" text-anchor="middle" fill="#E2E8F0">Auto Ratio Sort</text>
+
+    <rect x="390" y="294" width="150" height="36" rx="10" fill="#1E293B" stroke="#334155"/>
+    <text x="465" y="317" text-anchor="middle" fill="#E2E8F0">2x Bulk Modes</text>
+
+    <rect x="552" y="294" width="146" height="36" rx="10" fill="#1E293B" stroke="#334155"/>
+    <text x="625" y="317" text-anchor="middle" fill="#E2E8F0">5-Tier RBAC</text>
+  </g>
+
+  <text x="56" y="372" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13">English &amp; বাংলা Guide  •  Beginner-Friendly  •  One-Command Docker Install</text>
+
+  <!-- Right Side Visual Flow Card -->
+  <rect x="740" y="42" width="406" height="336" rx="20" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.5"/>
+  <text x="770" y="78" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="700">ONE UPLOAD → EVERY PLATFORM</text>
+  <text x="770" y="99" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">Smart routing by aspect ratio &amp; destination</text>
+
+  <!-- Source Box -->
+  <rect x="770" y="120" width="144" height="190" rx="14" fill="#0F172A" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="786" y="138" width="112" height="68" rx="8" fill="#1E293B" stroke="#334155"/>
+  <polygon points="834,158 834,186 858,172" fill="#6366F1"/>
+  <text x="842" y="228" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700">MPVUT Studio</text>
+  <text x="842" y="248" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">Video + Thumb</text>
+  <text x="842" y="266" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11">Global or Custom</text>
+  <text x="842" y="284" text-anchor="middle" fill="#67E8F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="600">Captions &amp; Comments</text>
+
+  <!-- Connector Arrows -->
+  <g stroke="#06B6D4" stroke-width="2" fill="none" opacity="0.85">
+    <path d="M914 160 C940 160, 942 142, 966 142"/>
+    <path d="M914 195 C940 195, 942 198, 966 198"/>
+    <path d="M914 230 C940 230, 942 254, 966 254"/>
+    <path d="M914 265 C940 265, 942 310, 966 310"/>
+  </g>
+
+  <!-- Destination Pills -->
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <!-- YouTube -->
+    <rect x="968" y="120" width="154" height="44" rx="10" fill="#1E293B" stroke="#EF4444" stroke-width="1.2"/>
+    <circle cx="990" cy="142" r="9" fill="#EF4444"/>
+    <polygon points="987,138 987,146 995,142" fill="#FFFFFF"/>
+    <text x="1008" y="140" fill="#F8FAFC" font-size="13" font-weight="700">YouTube</text>
+    <text x="1008" y="155" fill="#94A3B8" font-size="10">Videos &amp; Shorts</text>
+
+    <!-- Facebook -->
+    <rect x="968" y="176" width="154" height="44" rx="10" fill="#1E293B" stroke="#3B82F6" stroke-width="1.2"/>
+    <circle cx="990" cy="198" r="9" fill="#3B82F6"/>
+    <text x="990" y="202" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">f</text>
+    <text x="1008" y="196" fill="#F8FAFC" font-size="13" font-weight="700">Facebook</text>
+    <text x="1008" y="211" fill="#94A3B8" font-size="10">Pages &amp; Reels</text>
+
+    <!-- Instagram -->
+    <rect x="968" y="232" width="154" height="44" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+    <circle cx="990" cy="254" r="9" fill="#EC4899"/>
+    <rect x="985" y="249" width="10" height="10" rx="3" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="1008" y="252" fill="#F8FAFC" font-size="13" font-weight="700">Instagram</text>
+    <text x="1008" y="267" fill="#94A3B8" font-size="10">Reels &amp; Profiles</text>
+
+    <!-- TikTok -->
+    <rect x="968" y="288" width="154" height="44" rx="10" fill="#1E293B" stroke="#14B8A6" stroke-width="1.2"/>
+    <circle cx="990" cy="310" r="9" fill="#14B8A6"/>
+    <text x="990" y="314" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="800">T</text>
+    <text x="1008" y="308" fill="#F8FAFC" font-size="13" font-weight="700">TikTok</text>
+    <text x="1008" y="323" fill="#94A3B8" font-size="10">Vertical Clips</text>
+  </g>
+
+  <!-- Bottom Status -->
+  <text x="770" y="356" fill="#10B981" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600">● Publish Now or Schedule Across Any Timezone</text>
+</svg>
